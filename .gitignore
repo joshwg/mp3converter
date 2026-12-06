@@ -1,0 +1,29 @@
+# Python virtual environment (recreated by run.sh from requirements.txt)
+venv/
+.venv/
+
+# Python bytecode / tooling caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Converted output and in-progress temp files - music doesn't belong in the repo
+*.mp3
+*.part
+
+# Claude Code per-machine settings
+.claude/settings.local.json
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*~
+
+# OS clutter (incl. Windows metadata streams that appear when copying into WSL)
+.DS_Store
+Thumbs.db
+Desktop.ini
+*:Zone.Identifier
